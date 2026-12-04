@@ -295,3 +295,8 @@ Ejemplos dados por el profesor-> {
 }
 * Parte de explicacion del despliegue de kamal con nuestras palabras
 - explicar todo lo que hemos visto en la asignatura hasta la fecha.
+
+**Tarea "Acceso a datos y Despliegue"**
+Desarrollar una app sencilla con SpringBoot similar a las que hemos hecho de APIs, con SQLite. Y luego desplegarla com lo hemos explicado en despliegue, configurando dos deploys en dos maquinas(buscar de pago o gratis), uno de staging y otro de produccion. Stagins puede ser en maquina virtual local y produccion en vps. Configurar el despliegue con **kamal**, los yaml, los modelos, todo para poder compaginarlo con java. Buscar herramientas como bandit, linter o alembit para la automatizacion de todo, los test, formatero de codigo, seguridad, deteccion de secretos, repo en github desplegado, conectarse por ssh a los entornos y demas pero que funcionen con java.  Similar a api-tasks de despliegues, con crud para gente registrada y no registrada (Buscar otro tema) La app tiene que tener -> CRUD, rutas protegitas JWT(CRUD) y rutas prublicas(Registrarse), contraseñas cifradas.
+
+Aquitectura **Front** personalizado con interfaz grafica para no solo ver la pagina de swagger (JS vanilla, FLUTTER, REACT / REACT NATIVE, web o móvil) y **Back** opcional, con ambos contenedores desplegados.  Si es web, va todo dentro del vps, si es movil, el front va desplegado en android studio o el movil y se contecta con apirest al back.
